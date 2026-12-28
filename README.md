@@ -26,4 +26,4 @@ Status is one of: Not started, In progress, In review, Done.
 
 ## Layout
 
-Each project folder holds its brief, write-up and code. Raw data goes in a `data/` folder inside the project, which Git ignores. See [CONTRIBUTING.md](CONTRIBUTING.md) for the working routine.
+Each project folder holds its brief, write-up and code. Raw data goes in a `data/` folder inside the project, which Git ignores. Start with the [Git and GitHub guide](00-git-guide/), then read the [working rules](CONTRIBUTING.md).

@@ -1,37 +1,6 @@
-# Working routine
+# Working rules
 
-## One-time setup
-
-Install Git (or GitHub Desktop), then set the name and email that will appear on your commits. GitHub offers a private `noreply` address under Settings > Emails.
-
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "your-noreply-address"
-git clone PASTE-REPOSITORY-ADDRESS-HERE   # green "Code" button on the GitHub page
-cd Data_Analytics
-```
-
-## For project 1: the basics
-
-```bash
-git pull                                   # get the latest version
-git status                                 # see what changed
-git add 01-revenue-reconciliation          # choose what to save
-git commit -m "Add revenue bridge"         # save it with a message
-git push                                   # upload it
-```
-
-## From project 2: branches and reviews
-
-```bash
-git switch main
-git pull
-git switch -c 02-marketplace-sql           # start a branch
-# work, add and commit as above
-git push -u origin 02-marketplace-sql      # upload the branch
-```
-
-Then open a pull request on GitHub. Fix the review comments with new commits on the same branch, and merge once it is approved.
+New to Git? Start with the [Git and GitHub guide](00-git-guide/README.md).
 
 ## Good habits
 
