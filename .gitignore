@@ -1,0 +1,35 @@
+# Raw and generated data
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.zip
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*credentials*.json
+*service-account*.json
+profiles.yml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# dbt, Airflow, Spark
+target/
+dbt_packages/
+logs/
+spark-warehouse/
+metastore_db/
+
+# Office and system files
+~$*
+.DS_Store
+Thumbs.db
